@@ -1,0 +1,5 @@
+<svg width="300" height="420" viewBox="0 0 300 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="420" fill="#F3F4F6"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M150 120C175.405 120 196 140.595 196 166C196 191.405 175.405 212 150 212C124.595 212 104 191.405 104 166C104 140.595 124.595 120 150 120ZM198 241H102C94.268 241 88 247.268 88 255V316C88 323.732 94.268 330 102 330H198C205.732 330 212 323.732 212 316V255C212 247.268 205.732 241 198 241Z" fill="#9CA3AF"/>
+  <text x="150" y="360" text-anchor="middle" fill="#6B7280" font-family="Arial, sans-serif" font-size="14">Product Image</text>
+</svg>
